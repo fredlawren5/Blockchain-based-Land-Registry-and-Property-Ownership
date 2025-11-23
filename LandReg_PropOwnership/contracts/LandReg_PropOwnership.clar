@@ -817,7 +817,6 @@
         (ok new-valuation-id)
     )
 )
-
 ;; Record tax payment
 (define-public (pay-property-tax
     (property-id uint)
