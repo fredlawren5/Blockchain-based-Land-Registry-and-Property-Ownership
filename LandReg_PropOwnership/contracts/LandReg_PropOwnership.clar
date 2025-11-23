@@ -169,7 +169,6 @@
         notes: (string-ascii 500)
     }
 )
-
 ;; Track valuation count per property
 (define-map valuation-count
     { property-id: uint }
