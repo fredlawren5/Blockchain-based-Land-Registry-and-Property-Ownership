@@ -302,7 +302,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new user (government official, surveyor, etc.)
 (define-public (register-user
     (user principal)
