@@ -683,7 +683,6 @@
         (ok true)
     )
 )
-
 ;; Create mortgage
 (define-public (create-mortgage
     (property-id uint)
