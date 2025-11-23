@@ -116,7 +116,6 @@
         ruling: (optional (string-ascii 500))
     }
 )
-
 ;; Mortgages
 (define-map mortgages
     { mortgage-id: uint }
