@@ -727,7 +727,6 @@
         (ok new-mortgage-id)
     )
 )
-
 ;; Pay mortgage installment
 (define-public (pay-mortgage (mortgage-id uint) (payment-amount uint))
     (let
