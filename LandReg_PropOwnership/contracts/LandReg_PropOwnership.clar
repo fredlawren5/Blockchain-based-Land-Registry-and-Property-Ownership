@@ -54,7 +54,6 @@
         zone: (string-ascii 50)
     }
 )
-
 ;; Property Documents - Store document hashes
 (define-map property-documents
     { property-id: uint, doc-type: (string-ascii 50) }
