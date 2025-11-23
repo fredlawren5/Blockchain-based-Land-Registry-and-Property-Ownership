@@ -425,7 +425,6 @@
         (ok true)
     )
 )
-
 ;; Verify document (by authorized official)
 (define-public (verify-document (property-id uint) (doc-type (string-ascii 50)))
     (let
