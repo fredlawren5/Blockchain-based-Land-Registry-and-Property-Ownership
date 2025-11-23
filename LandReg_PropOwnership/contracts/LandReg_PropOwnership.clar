@@ -608,7 +608,6 @@
         (ok true)
     )
 )
-
 ;; File a dispute
 (define-public (file-dispute
     (property-id uint)
